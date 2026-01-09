@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nextopportunities-13ffc.web.app/sitemap.xml

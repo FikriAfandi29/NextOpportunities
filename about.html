@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - Next Opportunities</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>Next Opportunities | Beasiswa, Scholarships, Magang, Fellowship & Student Exchange</title>
+    <meta name="description"
+        content="Next Opportunities menyediakan daftar beasiswa (scholarships), magang (internships), fellowship, dan program pertukaran pelajar terbaru di Indonesia dan luar negeri." />
+    <meta name="keywords"
+        content="Next Opportunities, beasiswa, scholarship, magang, internship, fellowship, student exchange, peluang beasiswa, fully funded scholarship, program magang, pertukaran pelajar" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google-site-verification" content="-BXt1nY6biGb19WeLnE9Gd4VlvLDjSvILTGvyHFZC9g" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        smcBlue: '#00539B',
+                        smcLight: '#E8F0FA'
+                    },
+                    fontFamily: {
+                        sans: ['"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<style>
+    /* Ensure logo image is well sized */
+    .logo-img {
+        max-height: 64px;
+        height: auto;
+        width: auto;
+    }
+
+
+    /* Hide desktop nav by default on small screens */
+    @media (max-width: 639px) {
+        .main-nav {
+            display: none;
+        }
+    }
+
+    /* Optionally enhance spacing or layout if needed */
+    .main-nav a {
+        padding: 0.5rem 0.75rem;
+        transition: color 0.3s ease;
+    }
+
+    .main-nav a:hover {
+        color: #cbd5e1;
+        /* Tailwind slate-300 */
+    }
+
+    /* Optional: Hide scrollbar on mobile menu (if scrollable) */
+    #mobileMenu::-webkit-scrollbar {
+        display: none;
+    }
+</style>
+
+<body class="bg-white text-gray-800 font-sans">
+
+    <!-- Header -->
+    <!-- Header with Logo and Navigation -->
+    <header class="bg-smcBlue text-white shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <img src="images/logo.png" alt="NextOpportunities Logo" class="h-10 w-auto sm:h-12 logo-img" />
+                <h1 class="text-lg sm:text-xl font-semibold">Next Opportunities</h1>
+            </div>
+            <div class="sm:hidden">
+                <button onclick="toggleMenu()" class="text-white text-2xl focus:outline-none">☰</button>
+            </div>
+            <nav class="hidden sm:flex space-x-6 text-sm font-medium">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="scholarship.html" class="hover:underline">Opportunities Calendar</a>
+                <a href="about.html" class="hover:underline">About Us</a>
+                <a href="login.html" class="hover:underline">Login</a>
+                <a href="#" id="logoutBtn" class="hover:underline hidden">Logout</a>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="sm:hidden hidden bg-smcBlue px-4 pb-4 space-y-2">
+            <a href="index.html" class="block text-white hover:underline">Home</a>
+            <a href="scholarship.html" class="block text-white hover:underline">Opprtunities Calendar</a>
+            <a href="about.html" class="block text-white hover:underline">About Us</a>
+            <a href="login.html" class="block text-white hover:underline">Login</a>
+            <a href="#" id="logoutBtnMobile" class="block text-white hover:underline hidden">Logout</a>
+        </div>
+    </header>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.querySelector('.main-nav');
+            nav.classList.toggle('active');
+        }
+    </script>
+    <!-- Main -->
+    <main class="container mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-12">
+
+        <!-- Intro -->
+        <section class="text-center">
+            <h2 class="text-2xl sm:text-3xl font-bold text-smcBlue">About Us</h2>
+            <p class="mt-4 text-base sm:text-lg max-w-3xl mx-auto">
+                NextOpportunities is a platform designed to help students easily find global opportunities — from
+                <strong>scholarships</strong> and <strong>student exchanges</strong> to
+                <strong>fellowship programs</strong>. We simplify the search so you can focus on applying and achieving
+                your goals.
+            </p>
+        </section>
+        <section>
+            <h2 class="text-2xl sm:text-3xl font-bold text-smcBlue text-center">Who We Are</h2>
+            <p class="mt-4 text-base sm:text-lg max-w-4xl mx-auto text-center">
+                Next Opportunities was founded by Ahmad Fikri Afandi, a student who once struggled to access reliable
+                information about scholarships, exchange programs, and global opportunities. Today, the platform is run
+                by a team of students and young professionals committed to sharing verified resources, practical guides,
+                and real-life experiences — all to support your journey toward a brighter future.
+            </p>
+        </section>
+        <!-- Mission -->
+        <section>
+            <h2 class="text-2xl sm:text-3xl font-bold text-smcBlue text-center">Our Mission</h2>
+            <p class="mt-4 text-base sm:text-lg max-w-4xl mx-auto text-center">
+                We believe every student deserves access to global education. That’s why we created a simple, trusted,
+                and student-friendly platform to help you find real opportunities that match your dreams.
+            </p>
+        </section>
+        <!-- Core Areas -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="bg-smcLight rounded-lg p-6 shadow hover:shadow-lg transition" data-aos="zoom-in-up"
+                data-aos-duration="1000" data-aos-delay="200">
+                <h3 class="text-xl sm:text-2xl font-semibold text-smcBlue mb-2">🎓 Find Scholarships</h3>
+                <p>Browse updated scholarships for undergraduate, graduate, and research programs around the world.</p>
+            </div>
+
+            <div class="bg-smcLight rounded-lg p-6 shadow hover:shadow-lg transition" data-aos="fade-down"
+                data-aos-duration="1000" data-aos-delay="200">
+                <h3 class="text-xl sm:text-2xl font-semibold text-smcBlue mb-2">🌍 Find Exchange Programs</h3>
+                <p>Discover student exchange programs that let you study abroad, build networks, and experience new
+                    cultures.</p>
+            </div>
+
+            <div class="bg-smcLight rounded-lg p-6 shadow hover:shadow-lg transition" data-aos="zoom-in-up"
+                data-aos-duration="1000" data-aos-delay="200">
+                <h3 class="text-xl sm:text-2xl font-semibold text-smcBlue mb-2">🤝 Find Fellowships</h3>
+                <p>Explore fellowships that help you grow as a leader, researcher, or global changemaker — fully funded
+                    or partially supported.</p>
+            </div>
+            <div class="bg-smcLight rounded-lg p-6 shadow hover:shadow-lg transition" data-aos="fade-up"
+                data-aos-duration="1000" data-aos-delay="200">
+                <h3 class="text-xl sm:text-2xl font-semibold text-smcBlue mb-2">🔬 Find Research Grants</h3>
+                <p>Search for national and international research grants that support innovation, scientific work, and
+                    academic exploration.</p>
+            </div>
+        </section>
+
+
+
+        <section class="bg-smcLight p-6 sm:p-8 rounded-lg text-center shadow">
+            <h2 class="text-xl sm:text-2xl font-bold text-smcBlue mb-2">📬 Contact Us</h2>
+            <p class="text-base sm:text-lg break-words">
+                Questions or ideas? Reach out at
+                <a href="mailto:nextopportunities@email.com"
+                    class="underline text-blue-600">nextopportunities@email.com</a>
+            </p>
+        </section>
+
+    </main>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Optional: Sync logout button visibility if needed
+        const isLoggedIn = false; // Replace with actual auth check
+        if (isLoggedIn) {
+            document.getElementById('logoutBtn').style.display = 'inline';
+            document.getElementById('logoutBtnMobile').classList.remove('hidden');
+        }
+    </script>
+    <script>
+        AOS.init();
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Next Opportunities",
+  "url": "https://nextopportunities-13ffc.web.app",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://nextopportunities-13ffc.web.app/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Scholarship",
+  "name": "Beasiswa Full Funded di Universitas Indonesia",
+  "description": "Fully funded scholarship untuk mahasiswa sarjana dari seluruh dunia, tersedia di Next Opportunities.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Universitas Indonesia"
+  },
+  "applicationDeadline": "2025-06-07",
+  "url": "https://nextopportunities-13ffc.web.app/scholarship-detail.html?id=123",
+  "educationalLevel": "Undergraduate",
+  "programType": "Beasiswa / Scholarship",
+  "location": {
+    "@type": "Place",
+    "name": "Indonesia"
+  }
+}
+</script>
+    <footer class="bg-smcBlue text-white text-center py-4">
+        <p>&copy; 2025 Next Opportunities. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
